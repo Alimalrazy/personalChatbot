@@ -1,51 +1,193 @@
-Md. Alim Al Razy is an AI Specialist with deep expertise in NLP, machine learning, and scalable software systems. With a background in electrical engineering and hands-on leadership in LLM finetuning, game AI, and anomaly detection, he engineers intelligent systems that serve real-world needs.
+# Professional Profile — Md. Alim Al Razy
 
-Currently at Bulipe Tech (May 2025–Present), Md. Alim is building a prompt-to-game generator that lets users create functional games from natural language. This system uses a lightweight LLM to parse scene logic and auto-generate executable Pygame code, expanding game development access for non-programmers. He also developed an AI-powered grading assistant that applies transformer-based semantic models and rubric-based scoring to evaluate student answers—fine-tuned on QA datasets for fairness and accuracy.
+I am an AI and Machine Learning Engineer with over 5.5 years of professional experience across software engineering, embedded systems, networking, machine learning, deep learning, and artificial intelligence. I have more than 3 years of experience in the AI field, with practical experience in developing intelligent applications, machine learning models, LLM-powered systems, data-driven solutions, and scalable software applications.
 
-As a Full-Stack Developer at AI MSP (Mar 2025–May 2025, Remote), he built a behavioral anomaly detection engine using Z-score baselining, geo-velocity checks, and unsupervised ML (Isolation Forest, K-Means). He integrated HR context, threat feeds, and suppression logic to reduce false positives—bolstering alert quality in high-volume log environments.
+My academic background is in Electrical and Electronic Engineering, but my professional interests and career have increasingly focused on Artificial Intelligence, Machine Learning, and software development. I enjoy solving practical problems by combining mathematical reasoning, research, programming, and modern AI technologies. My experience spans the development lifecycle, including problem analysis, data preprocessing, model development, fine-tuning, evaluation, API integration, and application development.
 
-Previously at Devolved AI (Dec 2023–Apr 2025), Md. Alim led chatbot development by finetuning Yi-34b, LLaMA 2, and GPT-3.5-turbo, enabling real-time web retrieval, historical memory via LangChain, and API-enhanced information extraction. He also trained a custom LLM from scratch using hybrid parallelism on multi-GPU clusters, optimized model adaptability via fine-tuning, and handled massive-scale preprocessing in Spark—cleaning, normalizing, and debiasing datasets.
+## Professional Experience
 
-Earlier, at O’Dell Tech (Jul 2022–Nov 2023), he engineered a BERT-powered support chatbot that cut manual task loads by 50%, and developed a Bangla character detection system using CNN and GAN networks with 96% accuracy—paving the way for OCR and digital transformation in regional scripts.
+### AI MSP — Full-Stack Developer (Remote)
+**March 2025 – May 2025**
 
-He holds a B.Sc. in Electrical & Electronic Engineering from BRAC University (2019). As the first author of a research paper on silver nanoparticle synthesis and UV-VIS spectroscopy, he contributed to a research cited 55+ times, underscoring his analytical and interdisciplinary skills.
+At AI MSP, I worked on developing a behavioral anomaly detection system designed to identify unusual user activities in high-volume log environments.
 
-Md. Alim is a Bronze Medalist in the International Youth Math Challenge (IYMC), ranking in the top 20% globally.
+I implemented statistical anomaly detection techniques using Z-score-based baselines and time-based behavioral profiling. The system analyzed user activities such as login times, IP addresses, event frequencies, geographical movements, and unusual administrative activities.
 
-Experience of Alim Al Razy:
-Bulipe Tech, AI Specialist (May 2025 - Present)
-AI MSP, FULL STACK DEVELOPER (March 2025 - May 2025)
-DEVOLVED AI, MACHINE LEARNING ENGINEER (December 2023 - April 2025)
-O’DELL TECH, AI ENGINEER (July 2022 - November 2023)
-COLOCITY LIMITED, NETWORK AND SYSTEM ENGINEER (January 2021 - June 2022)
-AQUALINK BANGLADESH LIMITED, EMBEDDED SYSTEM ENGINEER (August 2019 - July 2020)
+I also worked with unsupervised machine learning algorithms, including Isolation Forest and K-Means, to identify abnormal behavioral patterns. Additionally, I integrated contextual information such as HR data, threat intelligence feeds, and VPN status, along with suppression logic to reduce false positives and unnecessary security alerts.
 
-Total experience: more than 5.5 years
-Experience in AI field: more than 3 years
+### Devolved AI — Machine Learning Engineer
+**December 2023 – April 2025**
 
+At Devolved AI, I worked on developing and improving LLM-powered applications, machine learning pipelines, and AI research initiatives.
 
-Project
-# AI based prompt-to-game generator
-Md. Alim Al Razy created the project named AI Game Generator is a tool that creates playable HTML games based on simple text descriptions. Users can choose between AI providers like OpenRouter and Google Gemini to power the generation process. The platform features an intuitive interface, fast game creation, and the ability to download games as standalone HTML files. Users can get started either by running a single HTML file without installation or by using the Streamlit version, which requires a Python setup. The document provides clear instructions for setting up the necessary API keys, using the tool with example game descriptions, and troubleshooting common issues.
+One of my major responsibilities involved developing an intelligent chatbot using models such as Yi-34B, LLaMA 2, and GPT-3.5-turbo. I integrated the SARP API to improve information extraction and used LangChain to implement conversational memory, allowing the chatbot to utilize historical interactions for more relevant responses. I also worked on integrating real-time internet information into the chatbot.
 
-# gradingSystemAutomation
-The AI-Powered Grading Automation project is a web application that uses Google's Gemini AI to grade student answers. The application, built with Python and Streamlit, features an intuitive interface where users input a question and an answer. The AI then evaluates the answer based on criteria such as accuracy, completeness, and clarity, providing a score from 0-10.
+Alongside application development, I explored Federated Learning and emerging research in Natural Language Processing and Large Language Models, particularly focusing on improving model intelligence and data privacy.
 
-#Resume Automation
-This project automates the categorization of resumes by using a machine learning model. It extracts and cleans text from PDF files, then uses a trained Support Vector Machine (SVM) to classify them into one of 24 predefined categories. The script saves the categorized results into a CSV file and also stores the trained model, vectorizer, and label encoder for future use. The model's performance is evaluated using metrics like accuracy, precision, and F1-score, with the results displayed in the console and as plots. To use it, you install the necessary Python libraries and run the script with a path to a directory of resumes.
+I also worked on building a Large Language Model from scratch and experimented with specialized fine-tuning methodologies to improve model adaptability and performance. To accelerate model training, I implemented hybrid parallelism using multiple GPUs, combining data parallelism and model parallelism and reducing training time by approximately 30%.
 
-# Bangla Character detection using GAN
-The project focuses on Bengali character recognition by classifying isolated characters using a Convolutional Neural Network (CNN). Built with TensorFlow and Keras, the model is trained on the BanglaLekha-Isolated dataset. The primary code is located in a Jupyter notebook that handles data preprocessing, model building, training, and evaluation, including a confusion matrix to assess performance. The project also includes a separate experiment with a Generative Adversarial Network (GAN) on the same dataset.
+For large-scale LLM data preparation, I used Apache Spark to preprocess datasets, remove duplicates and null values, perform quality checks, identify harmful or toxic content, and conduct statistical analysis.
 
-# Denoising Image
-Denoising image by Deep Learning model. Autoencoder is used to do this project and found the mean squared error is 0.02.
+### O'Dell Tech — AI Engineer
+**July 2022 – November 2023**
 
-Courses
+At O'Dell Tech, I developed AI-powered applications and machine learning solutions for practical business requirements.
 
-# Big Data, Data Science & Data Analytics | SEIP | 160 hours
-# Deep Learning for Computer Vision and NLP | AIQuest | 50 hours
-# Internet of Things | Brac University | 90 hours
-# Introduction to Astronomical Databases & Their Uses | MASLab, The Haus der Astronomie (HdA), Max Planck Institute for Astronomy | 4 hours
-# Vector Calculus | 60 hours | Community of Physics
-# Google Data Analytics Professional Certificate (8 Courses Series) | Google,Coursera | 84 hours
-# Machine Learning Specialization (4 Course Series) | University of Washington, Coursera | 78 hours
+One of my projects involved developing a chatbot using Google's BERT model to automate software support-related tasks. The solution reduced the manual workload of the support team by approximately 50%, improving operational efficiency.
+
+I also developed a Bangla character detection system using Convolutional Neural Networks (CNN) and Generative Adversarial Networks (GAN). The system achieved approximately 96% accuracy, demonstrating the potential of deep learning and GAN-based dataset enhancement for Bangla character recognition and document digitization.
+
+Additionally, I worked on an HRM predictive analytics system using historical human resource management data. The objective was to analyze historical workforce patterns and predict future organizational conditions. The analysis covered areas such as company growth, workforce planning, employee attrition, turnover, retention, performance, productivity, workforce demographics, and department-wise staffing trends. The system was intended to support data-driven workforce planning and organizational decision-making.
+
+### Colocity Limited — Network and System Engineer
+**January 2021 – June 2022**
+
+I worked as a Network and System Engineer, gaining practical experience in networking, system administration, and IT infrastructure. This role helped me develop a foundation in troubleshooting, technical operations, and maintaining IT systems.
+
+### Aqualink Bangladesh Limited — Embedded System Engineer
+**August 2019 – July 2020**
+
+I began my professional career as an Embedded System Engineer. This experience introduced me to embedded systems and practical engineering applications, strengthening my understanding of hardware-oriented systems and engineering problem-solving.
+
+## Selected Projects
+
+### 1. AI-Based Prompt-to-Game Generator
+
+I developed an AI-powered game generation application that transforms natural-language descriptions into playable HTML games.
+
+Users can describe a game in simple language, and the system uses AI providers such as OpenRouter and Google Gemini to generate the corresponding game. The application provides an intuitive interface, supports rapid game generation, and allows users to download games as standalone HTML files.
+
+I also worked on making the application accessible through different execution methods: users can run a standalone HTML version without installing additional software or use a Streamlit-based version with a Python environment. The project includes API-key configuration, example prompts, setup instructions, and troubleshooting guidance.
+
+### 2. AI-Powered Grading Automation
+
+I developed an AI-powered grading web application using Python, Streamlit, and Google's Gemini AI.
+
+Users can provide a question and a student's answer, and the system evaluates the response based on accuracy, completeness, and clarity. It then generates an automated score on a scale of 0–10.
+
+The project demonstrates how generative AI can be integrated into an application to automate parts of the educational assessment process.
+
+### 3. Resume Classification and Automation
+
+I developed a machine learning-based resume classification system that automates the processing and categorization of PDF resumes.
+
+The system extracts and cleans text from PDF documents and uses a Support Vector Machine (SVM) classifier to categorize resumes into 24 predefined domains.
+
+The model achieved the following evaluation results:
+
+- Accuracy: 61.77%
+- Precision: 63.13%
+- Recall: 61.77%
+- F1-score: 60.46%
+
+I also developed an automated workflow to process multiple resumes, generate categorized CSV reports, and organize resumes into their respective category folders. The trained model, text vectorizer, and label encoder are saved for future use.
+
+### 4. Bangla Character Recognition Using CNN and GAN
+
+I worked on a Bangla character recognition project using deep learning techniques.
+
+The classification model was developed using TensorFlow and Keras, with a Convolutional Neural Network trained on the BanglaLekha-Isolated dataset. The project included data preprocessing, model development, training, evaluation, and confusion matrix analysis.
+
+I also experimented with Generative Adversarial Networks (GANs) to enhance the dataset and explore their application in Bangla character recognition.
+
+The project achieved approximately 96% accuracy.
+
+### 5. AI-Based Text-to-Image Generation
+
+I developed a text-to-image generation workflow by integrating OpenAI's ChatGPT API with Stable Diffusion, an open-source text-to-image generation model.
+
+The system accepts a user's simple image prompt and uses ChatGPT to paraphrase, expand, and enhance it into a more detailed image description. The enhanced prompt is then passed to Stable Diffusion to generate the corresponding image.
+
+This approach improves the quality and detail of the input prompt before image generation.
+
+### 6. HRM Predictive Analytics
+
+I worked on a predictive analytics system using historical Human Resource Management (HRM) datasets to identify organizational and workforce trends.
+
+The project involved analyzing workforce-related information across multiple HR dimensions, including employee growth, attrition, turnover, retention, performance, productivity, demographics, and department-wise staffing.
+
+The goal was to use historical patterns and machine learning-based analysis to anticipate future workforce conditions and support organizational planning and decision-making.
+
+### 7. Cyberattack Detection Using Machine Learning
+
+I developed a machine learning-based cyberattack detection model using the Random Forest classification algorithm.
+
+The model was trained and evaluated to identify cyberattack-related patterns, achieving 88.7% accuracy on the test dataset.
+
+### 8. Image Denoising Using Autoencoders
+
+I implemented a deep learning-based image denoising system using an Autoencoder architecture.
+
+The model learned to reconstruct cleaner images from noisy inputs. The project achieved a Mean Squared Error (MSE) of approximately 0.02.
+
+### 9. Additional Computer Vision Projects
+
+I have also worked on several computer vision projects, including:
+
+- Handwritten digit prediction using and comparing three different CNN models.
+- Face recognition using OpenCV.
+- Moving object detection and location identification using OpenCV.
+
+These projects helped me gain practical experience in image processing, feature extraction, deep learning architectures, and computer vision applications.
+
+## Research Publication
+
+I am the first author of a research paper titled:
+
+**"Silver Nanoparticle Synthesis, UV-VIS Spectroscopy to Find Particle Size and Measure Resistance of Colloidal Solution."**
+
+The paper was published in the *Journal of Physics: Conference Series*, Volume 1706, Issue 1, Article 012020.
+
+The research involved silver nanoparticle synthesis, UV-VIS spectroscopy, particle-size analysis, and the measurement of the resistance of colloidal solutions. The publication has received more than 55 citations, reflecting its research impact.
+
+This research experience strengthened my analytical thinking, scientific investigation, and ability to work with experimental data.
+
+## Education
+
+**Bachelor of Science in Electrical and Electronic Engineering (EEE)**  
+BRAC University, 2019
+
+Although my academic background is in Electrical and Electronic Engineering, I have progressively developed my professional expertise in Artificial Intelligence, Machine Learning, Deep Learning, and software engineering.
+
+## Achievements
+
+**Bronze Medalist — International Youth Math Challenge (IYMC)**
+
+I achieved a Bronze Medal in the International Youth Math Challenge, ranking among the top 20% of participants worldwide.
+
+This achievement reflects my interest in mathematics, logical reasoning, and analytical problem-solving.
+
+## Professional Training and Certifications
+
+I have completed professional training and courses in several areas related to data science, artificial intelligence, mathematics, and engineering:
+
+1. **Big Data, Data Science & Data Analytics** — SEIP | 160 Hours
+2. **Deep Learning for Computer Vision and NLP** — AIQuest | 50 Hours
+3. **Internet of Things (IoT)** — BRAC University | 90 Hours
+4. **Introduction to Astronomical Databases & Their Uses** — MASLab, The Haus der Astronomie (HdA), Max Planck Institute for Astronomy | 4 Hours
+5. **Vector Calculus** — Community of Physics | 60 Hours
+6. **Google Data Analytics Professional Certificate** — Google, Coursera | 8-Course Series | 84 Hours
+7. **Machine Learning Specialization** — University of Washington, Coursera | 4-Course Series | 78 Hours
+
+## Technical Interests and Areas of Expertise
+
+My professional experience and projects have allowed me to work across several technical domains:
+
+- **Artificial Intelligence:** Applied AI, Generative AI, AI-powered applications, and intelligent automation.
+- **Machine Learning:** Supervised learning, unsupervised learning, classification, predictive analytics, and anomaly detection.
+- **Deep Learning:** CNNs, Autoencoders, GANs, and neural network development.
+- **Large Language Models:** LLM integration, fine-tuning, model development, conversational memory, and data preparation.
+- **Natural Language Processing:** BERT, text classification, semantic analysis, and language-based applications.
+- **Generative AI:** ChatGPT API, Google Gemini, Stable Diffusion, and AI-powered content and game generation.
+- **Data Engineering:** Apache Spark, data preprocessing, data cleaning, and large-scale dataset preparation.
+- **Computer Vision:** Image processing, character recognition, face recognition, object detection, and image denoising.
+- **Software Development:** Python, Streamlit, API integration, and full-stack application development.
+- **Research and Mathematics:** Mathematical reasoning, statistical analysis, experimental research, and scientific problem-solving.
+
+## Personal Introduction and Career Objective
+
+I consider myself a research-oriented engineer who enjoys understanding how technologies work and applying them to solve real-world problems. I am particularly interested in the intersection of Artificial Intelligence, mathematics, and software engineering.
+
+Throughout my career, I have worked on different types of engineering and software projects, from embedded systems and networking to machine learning, deep learning, and Large Language Models. This diverse experience has helped me develop an adaptable mindset and the ability to approach problems from different technical perspectives.
+
+I enjoy learning new technologies, experimenting with emerging research, building practical applications, and continuously improving my technical skills. My long-term goal is to contribute to the development of intelligent systems that are technically innovative, practically useful, and capable of solving meaningful real-world problems.
